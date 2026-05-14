@@ -1,0 +1,10 @@
+name: walkability_explorer
+title:
+username: bdyer
+account: bdyer
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17100884
+bundleId: 11887774
+url: https://bdyer.shinyapps.io/walkability_explorer/
+version: 1
